@@ -35,9 +35,10 @@ async function loadMovies() {
       card.setAttribute("data-video", movie.data_video);
       card.setAttribute("data-logo", movie.data_logo);
 
-      // 🌟 CORREÇÃO AQUI: Mudamos de movie.img_src para movie.img_poster para casar com seu JSON
+      // Criando uma imagem para div do .Card adicionando loading="layz" (carregamento preguiçoso)
+      // Podemos avisar o navegador para só carregar a imagem na memória quando o usuário rolar a página para baixo e o cartão estiver quase aparecendo na tela!
       card.innerHTML = `
-          <img src="${movie.img_poster}" alt="${movie.title}" onerror="this.style.display='none'; this.parentElement.classList.add('fallback-card');" />
+          <img src="${movie.img_poster}" alt="${movie.title}" loading="lazy" onerror="this.style.display='none'" />
           <div class="movie-hover">
             <div class="play-icon-purple"><i class="icon-play"></i></div>
           </div>

@@ -124,7 +124,7 @@ body {
   z-index: 2;
 }
 
-/* 🌟 ÁREA FIXADA SUPERIOR REORGANIZADA */
+/* ÁREA FIXADA SUPERIOR REORGANIZADA */
 .fixed-top-area {
   position: relative;
   top: -13px;
@@ -156,7 +156,7 @@ body {
   transform: scale(1.35) translateY(2%);
 }
 
-/* 🌟 LOGO FIXADO NO CANTO DO PLAYER DO YOUTUBE */
+/* LOGO FIXADO NO CANTO DO PLAYER DO YOUTUBE */
 .current-logo-overlay {
   position: absolute;
   top: 30px;
@@ -210,7 +210,7 @@ body {
   font-size: 16px;
 }
 
-/* 🌟 ÁREA DO CATÁLOGO DE BAIXO (AJUSTADA) */
+/* ÁREA DO CATÁLOGO DE BAIXO (AJUSTADA) */
 .scrollable-catalog {
   top: -35px;
   flex: 1;
@@ -299,7 +299,7 @@ body {
   font-size: 14px;
 }
 
-/* 🌟 MINI-MODAL LOGO FLUTUANTE GLOBAL */
+/* MINI-MODAL LOGO FLUTUANTE GLOBAL */
 .logo-modal {
   position: fixed; /* Fixado em relação ao monitor */
   width: 120px;
