@@ -31,7 +31,7 @@ async function loadMovies() {
     moviesData.forEach((movie) => {
       const card = document.createElement("div");
       card.className = "movie-card";
-      card.setAttribute("title", movie.title);
+      // card.setAttribute("title", movie.title);  //Comentada aqui para não atrapalhar o mouseover
       card.setAttribute("data-video", movie.data_video);
       card.setAttribute("data-logo", movie.data_logo);
 

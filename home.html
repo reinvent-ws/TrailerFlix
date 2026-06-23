@@ -42,6 +42,9 @@
           <div class="Submenu" title="Séries">
             <div class="icon-tv"></div>
           </div>
+          <div class="Submenu" title="Games">
+            <div class="icon-gamepad-2"></div>
+          </div>
           <div class="Submenu" title="Mais Vistos">
             <div class="icon-trending-up"></div>
           </div>
@@ -54,6 +57,9 @@
       <main class="main-content">
         <div class="fixed-top-area">
           <div class="banner-container curved-theater">
+            <!-- The invisible click-blocking overlay -->
+            <div class="video-overlay"></div>
+
             <iframe
               id="main-player"
               class="video-banner"
@@ -66,8 +72,6 @@
                 clipboard-write;
                 encrypted-media;
                 gyroscope;
-                picture-in-picture;
-                web-share;
               "
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen
