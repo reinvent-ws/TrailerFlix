@@ -80,7 +80,7 @@
   {
     "title": "Só Por Uma Noite",
     "data_video": "JRG244IfrRE",
-    "data_logo": "OneNightOnly.png",
+    "data_logo": "assets/OneNightOnly.png",
     "img_poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeljKREU8Mr3p-_m-v8o31SmMo32oFnIy-AVU8gtzXsEYG55pPTq-w4qU&s=10"
   },
   {
@@ -126,9 +126,21 @@
     "img_poster": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/backrooms-filme.jpg?w=1200&h=1200&crop=1"
   },
   {
-    "title": "Origem",
-    "data_video": "sYXr3ZgyS2U",
-    "data_logo": "https://image.tmdb.org/t/p/original/kPQrUwdpoONe5jdOuHgQfRXyUf1.png",
-    "img_poster": "https://cdn.observatoriodocinema.com.br/2024/11/origem.jpeg"
+    "title": "Enfeitiçadas: Bem-vindos a Hexe",
+    "data_video": "mtC4sjABZNw",
+    "data_logo": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1cc2b238-c16c-457f-8931-75997ab397b4/dlipt6e-551d67ce-4a6b-4e31-92f8-59a34b5cf8e5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xY2MyYjIzOC1jMTZjLTQ1N2YtODkzMS03NTk5N2FiMzk3YjQvZGxpcHQ2ZS01NTFkNjdjZS00YTZiLTRlMzEtOTJmOC01OWEzNGI1Y2Y4ZTUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.J87-w0Hyx_NzQG6P3h66eIBjDTA8r8I21OjkT1Jv2L4",
+    "img_poster": "https://cdn.abcotvs.com/dip/images/19310316_vert-061626-otrc-hexed-trailer-vid.jpg?w=1600"
+  },
+  {
+    "title": "Eu vou te encontrar",
+    "data_video": "ZRDp88kZn2A",
+    "data_logo": "https://image.tmdb.org/t/p/original/pq0SQmlXpi3d28I12A9dioUti8I.png",
+    "img_poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0lYDGFM-wrL0zZLjmyZzCo5MYiOw_GvlHm8VbKb1q-sX7_12s1XJ5bow&s=10"
+  },
+  {
+    "title": "O diabo veste Prada 2",
+    "data_video": "PMd1at7OwiE",
+    "data_logo": "https://lumiere-a.akamaihd.net/v1/images/au_movies_the-devil-wears-prada-2_logo_tt_350_37930912.png",
+    "img_poster": "https://assets.teenvogue.com/photos/6980d3cee4eb132a55d459c9/1:1/w_1334,h_1334,c_limit/MCDDEWE_WD002.jpg"
   }
 ]

@@ -247,9 +247,11 @@ body {
   border-radius: 12px;
   overflow: hidden;
   cursor: pointer;
-  background-color: #131426;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
   transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border: 1px solid transparent;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
 }
 
 .movie-card img {
@@ -260,8 +262,22 @@ body {
 }
 
 .movie-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 24px rgba(168, 85, 247, 0.25);
+  transform: scale(104%);
+  box-shadow: 0 12px 24px #a855f740;
+  /* Your gradient */
+  background: linear-gradient(var(--angle), transparent, transparent, #a855f7)
+    border-box;
+  animation: 30s spin linear infinite;
+}
+
+@keyframes spin {
+  from {
+    --angle: 180deg;
+  }
+
+  to {
+    --angle: 540deg;
+  }
 }
 
 .movie-hover {
