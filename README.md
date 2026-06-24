@@ -6,6 +6,8 @@
 
 O **TrailerFlix** é uma plataforma web moderna e responsiva projetada para entusiastas do cinema assistirem e navegarem pelos últimos trailers de filmes e séries em cartaz. Com uma interface inspirada nos principais serviços de streaming atuais, o projeto combina fluidez visual, troca instantânea de conteúdos e um sistema automatizado de reprodução contínua.
 
+**TrailerFlix** is a modern and responsive web platform designed for movie enthusiasts to watch and browse the latest trailers for films and series currently showing. With an interface inspired by today's leading streaming services, the project combines visual fluidity, instant content switching, and an automated continuous playback system.
+
 ---
 
 ## 🚀 Funcionalidades Principais
