@@ -8,7 +8,7 @@
   {
     "title": "Mortal Kombat II",
     "data_video": "b24oG7qCwp4",
-    "data_logo": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1cc2b238-c16c-457f-8931-75997ab397b4/dkch3oj-03af9a62-bc3e-4fc0-bf31-d3156cc46ea3.png/v1/fill/w_1280,h_600/mortal_kombat_2_logo_by_draco_awesomeness_dkch3oj-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjAwIiwicGF0aCI6Ii9mLzFjYzJiMjM4LWMxNmMtNDU3Zi04OTMxLTc1OTk3YWIzOTdiNC9ka2NoM29qLTAzYWY5YTYyLWJjM2UtNGZjMC1iZjMxLWQzMTU2Y2M0NmVhMy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.ygfZYP4LUyIwMpfpBpM2w-e-QlI43-a35S_4AkRt96s",
+    "data_logo": "assets/mortal-kombat-2-logo.webp",
     "img_poster": "https://shorturl.at/UvZyb"
   },
   {
@@ -26,7 +26,7 @@
   {
     "title": "Shrek 5",
     "data_video": "LJdY1vjYnOM",
-    "data_logo": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34724bad-8868-4382-ba43-0018a0bdb9a4/dm9pomt-df966030-cb0d-41ae-ab66-1495c754f42f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8zNDcyNGJhZC04ODY4LTQzODItYmE0My0wMDE4YTBiZGI5YTQvZG05cG9tdC1kZjk2NjAzMC1jYjBkLTQxYWUtYWI2Ni0xNDk1Yzc1NGY0MmYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.aHkiY5YLnHI9r_flQG8MlVfk41UqUtFP3OHIkIDS0lw",
+    "data_logo": "assets/shrek-5-logo.webp",
     "img_poster": "https://conteudo.imguol.com.br/c/entretenimento/73/2026/06/16/shrek-5-ganha-primeiro-teaser-1781626342255_v2_3x4.png"
   },
   {
@@ -38,7 +38,7 @@
   {
     "title": "Mestres do Universo",
     "data_video": "S3SMDqnN6fY",
-    "data_logo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mastersofrheuniverselogo.png",
+    "data_logo": "assets/masters-of-the-universe-logo.webp",
     "img_poster": "https://static.wikia.nocookie.net/heroes-and-villain/images/2/2b/Skeletor_live-action.jpg/revision/latest?cb=20260127175923"
   },
   {
@@ -51,7 +51,7 @@
     "title": "Super-Girl",
     "data_video": "s1-pfiVMKAs",
     "data_logo": "https://image.tmdb.org/t/p/original/d3uNCFmZUcsZWXr0j6c7Yp1qJzN.png",
-    "img_poster": "https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/5589/194679b21fdd202c6a300c833813c118.jpg"
+    "img_poster": "assets/super-girl.webp"
   },
   {
     "title": "Moana",
@@ -62,32 +62,32 @@
   {
     "title": "Minions e Monstros",
     "data_video": "V-O-uBaHk3c",
-    "data_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Minions_%26_Monsters.svg/960px-Minions_%26_Monsters.svg.png",
-    "img_poster": "https://people.com/thmb/6aSGmZ9dQ06Zj-2NqMypwA6YKLQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(984x528:986x530)/minions-and-monsters-trailer-020926-e6739ed12aa44340824e43581827c00b.jpg"
+    "data_logo": "assets/minions-and-monsters-logo.webp",
+    "img_poster": "assets/minions-and-monsters.webp"
   },
   {
     "title": "Coiote contra ACME",
     "data_video": "Nw8RJL3_ADU",
-    "data_logo": "https://art.ngfiles.com/images/5569000/5569220_625848_boodle2003_coyote-vs-acme-logo.9b6776eea58b4148c7dd07ebaa850bb4.webp?f1711667882",
-    "img_poster": "https://cdn.discussingfilm.net/wp-content/uploads/2025/07/Wile-Coyote-vs-acme.jpg"
+    "data_logo": "assets/coyote-vs-acme-logo.webp",
+    "img_poster": "assets/coyote-vs-acme.webp"
   },
   {
     "title": "Toy Story 5",
     "data_video": "-YbiBclEEgo",
     "data_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Toy_Story_5_logo.svg/500px-Toy_Story_5_logo.svg.png",
-    "img_poster": "https://cnbl-cdn.bamgrid.com/assets/6af4ccf39711e888821129f02c59c7dfe0bb24c4ad33d10323bbe2eb35126415/original"
+    "img_poster": "assets/toy-story-5.webp"
   },
   {
     "title": "Só Por Uma Noite",
     "data_video": "JRG244IfrRE",
-    "data_logo": "assets/OneNightOnly.png",
+    "data_logo": "assets/one-night-only-logo.webp",
     "img_poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeljKREU8Mr3p-_m-v8o31SmMo32oFnIy-AVU8gtzXsEYG55pPTq-w4qU&s=10"
   },
   {
     "title": "Dia D",
     "data_video": "SCYT8vb2siQ",
     "data_logo": "https://media.pathe.sn/movie/mx/52289/logo-title/lg/2/media",
-    "img_poster": "https://helios-i.mashable.com/imagery/articles/03gpB3bmQ8rHAqAQCOgugrU/hero-image.fill.size_1200x1200.v1781018763.jpg"
+    "img_poster": "assets/disclosure-day.webp"
   },
   {
     "title": "Todo Mundo em Pânico 6",
@@ -111,7 +111,7 @@
     "title": "Resgate em Grande Altitude",
     "data_video": "4KIOLMv2ItI",
     "data_logo": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/346x192/v3/t/assets/p28990405_ttd_h95_aa.png",
-    "img_poster": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fa%2Fgracenote%2Fa46906547d3dd3b77c4f7be50a1d7201.jpg"
+    "img_poster": "assets/cleaner.webp"
   },
   {
     "title": "Mensagens para Isabelle",
@@ -128,19 +128,19 @@
   {
     "title": "Enfeitiçadas: Bem-vindos a Hexe",
     "data_video": "mtC4sjABZNw",
-    "data_logo": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1cc2b238-c16c-457f-8931-75997ab397b4/dlipt6e-551d67ce-4a6b-4e31-92f8-59a34b5cf8e5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8xY2MyYjIzOC1jMTZjLTQ1N2YtODkzMS03NTk5N2FiMzk3YjQvZGxpcHQ2ZS01NTFkNjdjZS00YTZiLTRlMzEtOTJmOC01OWEzNGI1Y2Y4ZTUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.J87-w0Hyx_NzQG6P3h66eIBjDTA8r8I21OjkT1Jv2L4",
-    "img_poster": "https://cdn.abcotvs.com/dip/images/19310316_vert-061626-otrc-hexed-trailer-vid.jpg?w=1600"
+    "data_logo": "assets/hexed-logo.webp",
+    "img_poster": "https://cdn.abcotvs.com/dip/images/19310316_vert-061626-otrc-hexed-trailer-vid.jpg?w=300"
   },
   {
     "title": "Eu vou te encontrar",
     "data_video": "ZRDp88kZn2A",
     "data_logo": "https://image.tmdb.org/t/p/original/pq0SQmlXpi3d28I12A9dioUti8I.png",
-    "img_poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0lYDGFM-wrL0zZLjmyZzCo5MYiOw_GvlHm8VbKb1q-sX7_12s1XJ5bow&s=10"
+    "img_poster": "assets/i-will-find-you.webp"
   },
   {
     "title": "O diabo veste Prada 2",
     "data_video": "PMd1at7OwiE",
     "data_logo": "https://lumiere-a.akamaihd.net/v1/images/au_movies_the-devil-wears-prada-2_logo_tt_350_37930912.png",
-    "img_poster": "https://assets.teenvogue.com/photos/6980d3cee4eb132a55d459c9/1:1/w_1334,h_1334,c_limit/MCDDEWE_WD002.jpg"
+    "img_poster": "assets/the-devil-wears-Prade-2.webp"
   }
 ]
