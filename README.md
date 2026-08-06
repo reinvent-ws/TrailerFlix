@@ -1,6 +1,9 @@
 <p align="center">
   <img width="480" height="258" alt="Gravação de Tela 2026-06-24 101923" src="https://github.com/user-attachments/assets/778ed47a-2f7a-4600-9248-4a8c48033983" />
 </p>
+<p align="center">
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64715285-2dfc-4f3a-9b7f-d88909816728" />
+</p>
 
 ---
 
@@ -45,7 +48,3 @@ O projeto foi construído utilizando tecnologias web puras (Vanilla Architecture
 ```
 
 ---
-
-<p align="center">
-  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64715285-2dfc-4f3a-9b7f-d88909816728" />
-</p>
